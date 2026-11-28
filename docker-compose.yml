@@ -1,0 +1,10 @@
+services:
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: my-quasar-frontend:latest
+    container_name: quasar-frontend
+    ports:
+      - "8080:80"
+    restart: unless-stopped
